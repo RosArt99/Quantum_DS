@@ -1,0 +1,4 @@
+# Tools for development only (tests, linting, notebooks)
+pytest>=8
+ruff>=0.6
+jupyterlab>=4
