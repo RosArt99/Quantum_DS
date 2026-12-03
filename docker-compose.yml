@@ -9,10 +9,8 @@ services:
     working_dir: /workspace
     volumes:
       - .:/workspace
-      # Original task files, read-only
-      - "../task/DS Engineer_Test Task:/data:ro"
-    environment:
-      DATA_DIR: /data
+      # Task 2 data (not in git), read-only inside the container
+      - ./task2_regression/data:/workspace/task2_regression/data:ro
     # Jupyter is reachable only from this computer
     ports:
       - "127.0.0.1:8888:8888"

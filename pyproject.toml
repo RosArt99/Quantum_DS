@@ -1,2 +1,3 @@
 [tool.ruff]
 target-version = "py312"
+src = [".", "task1_islands", "task2_regression"]

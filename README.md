@@ -5,10 +5,11 @@
 ## Tasks
 
 - [Task 1: Counting islands](task1_islands)
+- [Task 2: Regression on tabular data](task2_regression)
 
 ## Setup (Docker)
 
-Everything runs in one container. The task data is mounted read-only at `/data`.
+Everything runs in one container. Task 2 data goes into `task2_regression/data/` (read-only inside the container).
 
 ```bash
 docker compose build
