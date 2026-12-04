@@ -1,3 +1,11 @@
+# Task 1: Counting islands
+
+Count the islands on an M×N map where `1` is land and `0` is water.
+
+Land cells are part of one island only if they touch horizontally or vertically.
+Cells that touch only diagonally are separate islands: in the second test case
+three diagonal `1`s give 3, not 1.
+
 ## Input format
 
 ```

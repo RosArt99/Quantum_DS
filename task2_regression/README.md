@@ -61,4 +61,6 @@ python task2_regression/train.py
 python task2_regression/predict.py
 ```
 
+To open the notebook locally, also `pip install jupyterlab`.
+
 Both scripts have default paths; `--help` lists the options (`--data`, `--model`, `--output`).
