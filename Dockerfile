@@ -24,5 +24,8 @@ RUN pip install -r requirements-dev.txt
 COPY task2_regression/requirements.txt task2_regression/
 RUN pip install -r task2_regression/requirements.txt
 
+COPY task3_mnist/requirements.txt task3_mnist/
+RUN pip install -r task3_mnist/requirements.txt
+
 USER dev
 CMD ["bash"]

@@ -6,6 +6,7 @@
 
 - [Task 1: Counting islands](task1_islands)
 - [Task 2: Regression on tabular data](task2_regression)
+- [Task 3: MNIST classifier (OOP)](task3_mnist)
 
 ## Setup (Docker)
 

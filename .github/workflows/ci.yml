@@ -18,9 +18,14 @@ jobs:
           cache-dependency-path: |
             requirements-dev.txt
             task2_regression/requirements.txt
+            task3_mnist/requirements.txt
 
       - name: Install dependencies
-        run: pip install -r requirements-dev.txt -r task2_regression/requirements.txt
+        run: >
+          pip install
+          -r requirements-dev.txt
+          -r task2_regression/requirements.txt
+          -r task3_mnist/requirements.txt
 
       - name: Lint
         run: ruff check --output-format=github .
